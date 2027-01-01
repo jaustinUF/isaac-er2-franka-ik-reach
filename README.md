@@ -1,4 +1,4 @@
-# isaac-er2-franka
+# isaac-er2-franka-ik-reach
 
 Gemini Robotics ER 2 directing a Franka Panda in NVIDIA Isaac Sim 5.1, over ROS 2 Jazzy.
 ER 2 looks at a camera frame and points at a target. We deproject the point to world
